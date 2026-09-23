@@ -5,8 +5,8 @@
 class Smugglex < Formula
   desc "Rust-powered http request smuggling scanner"
   homepage "https://github.com/hahwul/smugglex"
-  url "https://github.com/hahwul/smugglex/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "1d1e96a5eec15e91a285f59b6b913bdbe35b2afa34df8aa2058d24ef80f18e9f"
+  url "https://github.com/hahwul/smugglex/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "0ccc3d77fb95189844885016202e22094b4254e32402cb64adf5985bc89236f8"
   license "MIT"
 
   depends_on "rust"
